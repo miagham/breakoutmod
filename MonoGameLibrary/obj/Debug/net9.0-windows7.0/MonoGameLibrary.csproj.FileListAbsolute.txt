@@ -1,0 +1,15 @@
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\bin\Debug\net9.0-windows7.0\Content\Arial.xnb
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\bin\Debug\net9.0-windows7.0\Content\SpriteMarker.xnb
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\bin\Debug\net9.0-windows7.0\MonoGameLibrary.deps.json
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\bin\Debug\net9.0-windows7.0\MonoGameLibrary.dll
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\bin\Debug\net9.0-windows7.0\MonoGameLibrary.pdb
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\mgcb.tool.restore
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\MonoGameLibrary.csproj.AssemblyReference.cache
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\MonoGameLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\MonoGameLibrary.AssemblyInfoInputs.cache
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\MonoGameLibrary.AssemblyInfo.cs
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\MonoGameLibrary.csproj.CoreCompileInputs.cache
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\MonoGameLibrary.dll
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\refint\MonoGameLibrary.dll
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\MonoGameLibrary.pdb
+C:\Users\miiaa\Downloads\BreakoutBoring\MonoGameLibrary\obj\Debug\net9.0-windows7.0\ref\MonoGameLibrary.dll

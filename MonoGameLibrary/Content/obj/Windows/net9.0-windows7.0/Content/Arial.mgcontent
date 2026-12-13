@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/miiaa/Downloads/BreakoutBoring/MonoGameLibrary/Content/Arial.spritefont</SourceFile>
+  <SourceTime>2026-12-13T11:43:14.5772914-06:00</SourceTime>
+  <DestFile>C:/Users/miiaa/Downloads/BreakoutBoring/MonoGameLibrary/Content/bin/Windows/Content/Arial.xnb</DestFile>
+  <DestTime>2026-12-13T12:02:25.8228059-06:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2026-08-14T16:50:10-05:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2026-08-14T16:50:10-05:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
